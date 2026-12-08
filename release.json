@@ -1,25 +1,25 @@
-{
-  "version": "0.2.39",
-  "runtimeVersion": "8.0.22",
-  "sha256": "9601d0503accb552ddf8bf412685bfb5318a27d187cc06a5832796925daa0af8",
-  "length": 513851,
-  "parts": [
-    "payload/0.2.39/application.001",
-    "payload/0.2.39/application.002",
-    "payload/0.2.39/application.003",
-    "payload/0.2.39/application.004",
-    "payload/0.2.39/application.005",
-    "payload/0.2.39/application.006",
-    "payload/0.2.39/application.007",
-    "payload/0.2.39/application.008",
-    "payload/0.2.39/application.009",
-    "payload/0.2.39/application.010",
-    "payload/0.2.39/application.011",
-    "payload/0.2.39/application.012",
-    "payload/0.2.39/application.013",
-    "payload/0.2.39/application.014",
-    "payload/0.2.39/application.015",
-    "payload/0.2.39/application.016"
-  ],
-  "notes": "- Accueil \u2192 Point z\u00e9ro permet de choisir, corriger ou supprimer la r\u00e9f\u00e9rence. Descendre diminue les cotes relatives et Monter les augmente.\n- Accueil \u2192 Affichage \u2192 Noms des calques GPS permet de masquer ou d\u2019afficher ces noms sur le plan ind\u00e9pendamment des cotes et des num\u00e9ros.\n- L\u2019export SSPACK \u00e9crit les trac\u00e9s en g\u00e9om\u00e9trie de Construction 2D. Dans VIP3D, le mod\u00e8le se trouve sous Construction Markup \u2192 Symbols \u2192 My Groups.\n- Les cadres s\u2019ajustent \u00e0 la largeur et \u00e0 la hauteur des notes et des cotes topo. Le nom du mod\u00e8le reprend exactement le nom de fichier choisi."
+{
+  "version": "0.2.40",
+  "runtimeVersion": "8.0.22",
+  "sha256": "1b528222e666e89d415f0e7619e6e5dc794486f3ceb5145927136c6e59cc751a",
+  "length": 516387,
+  "parts": [
+    "payload/0.2.40/application.001",
+    "payload/0.2.40/application.002",
+    "payload/0.2.40/application.003",
+    "payload/0.2.40/application.004",
+    "payload/0.2.40/application.005",
+    "payload/0.2.40/application.006",
+    "payload/0.2.40/application.007",
+    "payload/0.2.40/application.008",
+    "payload/0.2.40/application.009",
+    "payload/0.2.40/application.010",
+    "payload/0.2.40/application.011",
+    "payload/0.2.40/application.012",
+    "payload/0.2.40/application.013",
+    "payload/0.2.40/application.014",
+    "payload/0.2.40/application.015",
+    "payload/0.2.40/application.016"
+  ],
+  "notes": "- Cliquez sur un texte ou sur sa fl\u00e8che pour le d\u00e9placer. Le menu contextuel du texte permet d\u2019ajouter une fl\u00e8che coud\u00e9e. Le cadre et la pointe se d\u00e9placent s\u00e9par\u00e9ment.\n- En mode \u00c9l\u00e9ments visibles, les exports DXF et SSPACK suivent l\u2019affichage des num\u00e9ros de points. Les rep\u00e8res et les cotes visibles sont conserv\u00e9s.\n- L\u2019aper\u00e7u de l\u2019export SSPACK permet d\u2019aligner une ligne sur l\u2019axe X ou Y.\n- Le s\u00e9lecteur de fichiers propose les formats pris en charge. Le lecteur PDF Windows inclus prend en charge la r\u00e9solution de l\u2019aper\u00e7u."
 }
